@@ -129,6 +129,7 @@
 1. [OBBBA Calculators](https://obbbacalculators.com/) - free calculators for the 2025 US tax law's new deductions (no tax on overtime and tips, the $40k SALT cap with MAGI phase-down, senior and car-loan-interest deductions) plus 2027 bracket tables; machine-readable dataset at [obbba-tax-data](https://github.com/archorfight/obbba-tax-data-2026-2027); no sign-up, no ads
 1. [CostSegSheet](https://costseg.hanzilla.co) - free browser-local IRS cost segregation, MACRS Pub. 946 depreciation, and Form 3115 §481(a) catch-up calculator ([source code](https://github.com/hanzili/irs-cost-segregation-macrs-form3115-cli)); runs locally in the browser, no sign-up
 1. [EstimatedTax.com calculators](https://estimatedtax.com/calculators) - free US calculators for quarterly estimated tax: the safe harbor payment, the Form 2210 underpayment penalty, 1099 and self-employment tax, RSU and RMD tax; no sign-up
+1. [2026 Q4 Estimated Tax Calculator](https://five-buck-shop.pages.dev/2026-q4-estimated-tax-calculator/) - free US calculator for 2026 self-employment tax and the Form 1040-ES fourth-quarter payment due January 15, 2027, for freelancers and 1099 workers; runs in the browser, no sign-up
 
 ### 401K analyzers
 
